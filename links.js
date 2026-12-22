@@ -79,6 +79,18 @@ const PRODUTOS = [
     url: "https://s.shopee.com.br/LplPo2QYj",
     foto: "img/produto-caneca-mentalista.jpg",
   },
+  {
+    nome: "Tabuleiro magnético dobrável",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/5qAhzuJnXt",
+    foto: "img/produto-tabuleiro-magnetico.jpg",
+  },
+  {
+    nome: "Relógio de xadrez digital",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/A00GxbtRYa",
+    foto: "img/produto-relogio.jpg",
+  },
   // Escondido em 22/12/2026: a Shopee responde "O produto não existe".
   // {
   //   nome: "Cartão do Saul",
