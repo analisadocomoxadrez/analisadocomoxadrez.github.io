@@ -31,12 +31,13 @@ const LINKS = [
     url: "https://buymeacoffee.com/analisadocomoxadrez",
     destaque: true,
   },
-  {
-    nota: "★",
-    titulo: "Seja membro no YouTube",
-    descricao: "Vídeos antecipados e voto na próxima cena",
-    url: "https://www.youtube.com/@analisadocomoxadrez/join",
-  },
+  // Escondido até o clube de membros ser ativado. Para mostrar, apague as barras //.
+  // {
+  //   nota: "★",
+  //   titulo: "Seja membro no YouTube",
+  //   descricao: "Vídeos antecipados e voto na próxima cena",
+  //   url: "https://www.youtube.com/@analisadocomoxadrez/join",
+  // },
   {
     nota: "✓",
     titulo: "Parcerias e contato",
