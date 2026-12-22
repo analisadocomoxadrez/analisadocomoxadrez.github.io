@@ -69,10 +69,22 @@ const PRODUTOS = [
     foto: "img/produto-xadrez.jpg",
   },
   {
-    nome: "Miniaturas de Breaking Bad",
+    nome: "Bonecos de Breaking Bad",
     loja: "Shopee",
-    url: "https://s.shopee.com.br/1W1inkBtpV",
-    foto: "img/produto-miniaturas.jpg",
+    url: "https://s.shopee.com.br/907jo9mLRV",
+    foto: "img/produto-bonecos-breaking-bad.jpg",
+  },
+  {
+    nome: "As 48 Leis do Poder",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/8Ks30vosnJ",
+    foto: "img/produto-48-leis.jpg",
+  },
+  {
+    nome: "Copo do Saul Goodman",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/8AYcocpW8I",
+    foto: "img/produto-copo-saul.jpg",
   },
   {
     nome: "Caneca de mentalista",
@@ -89,8 +101,14 @@ const PRODUTOS = [
   {
     nome: "Relógio de xadrez digital",
     loja: "Shopee",
-    url: "https://s.shopee.com.br/A00GxbtRYa",
-    foto: "img/produto-relogio.jpg",
+    url: "https://s.shopee.com.br/9ARA0Sli6W",
+    foto: "img/produto-relogio-digital.jpg",
+  },
+  {
+    nome: "Xadrez magnético de viagem",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/80FCcJq9TH",
+    foto: "img/produto-xadrez-viagem.jpg",
   },
   // Escondido em 22/12/2026: a Shopee responde "O produto não existe".
   // {
