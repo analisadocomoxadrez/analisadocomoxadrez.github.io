@@ -62,23 +62,30 @@ const LINKS = [
 // Em "loja", escreva "Amazon" nos produtos dela: isso liga o aviso
 // que o contrato da Amazon exige.
 const PRODUTOS = [
+  // Filmes e séries do canal
   {
-    nome: "Tabuleiros e peças de xadrez",
+    nome: "Boina estilo Peaky Blinders",
     loja: "Shopee",
-    url: "https://s.shopee.com.br/5qAhxbX5Hh",
-    foto: "img/produto-xadrez.jpg",
+    url: "https://s.shopee.com.br/4VfTTZlzpu",
+    foto: "img/produto-boina-peaky-blinders.jpg",
+  },
+  {
+    nome: "Caderno Death Note com pena",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/6q3OFttu87",
+    foto: "img/produto-caderno-death-note.jpg",
+  },
+  {
+    nome: "Camiseta Los Pollos Hermanos",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/4B2d5CTwDC",
+    foto: "img/produto-camiseta-pollos.jpg",
   },
   {
     nome: "Bonecos de Breaking Bad",
     loja: "Shopee",
     url: "https://s.shopee.com.br/907jo9mLRV",
     foto: "img/produto-bonecos-breaking-bad.jpg",
-  },
-  {
-    nome: "As 48 Leis do Poder",
-    loja: "Shopee",
-    url: "https://s.shopee.com.br/8Ks30vosnJ",
-    foto: "img/produto-48-leis.jpg",
   },
   {
     nome: "Copo do Saul Goodman",
@@ -91,6 +98,67 @@ const PRODUTOS = [
     loja: "Shopee",
     url: "https://s.shopee.com.br/LplPo2QYj",
     foto: "img/produto-caneca-mentalista.jpg",
+  },
+  {
+    nome: "Quadros de O Poderoso Chefão",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/5qAr45nxy6",
+    foto: "img/produto-quadro-chefao.jpg",
+  },
+  {
+    nome: "Caneca do Dr. House",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/40jCsvG9YV",
+    foto: "img/produto-caneca-house.jpg",
+  },
+  {
+    nome: "Quadro do Scarface",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/70MoSGzyLV",
+    foto: "img/produto-quadro-scarface.jpg",
+  },
+  {
+    nome: "Livro Oppenheimer",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/5LEaTH9RfF",
+    foto: "img/produto-livro-oppenheimer.jpg",
+  },
+  {
+    nome: "Livro Laranja Mecânica",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/8poSdfjjGa",
+    foto: "img/produto-livro-laranja-mecanica.jpg",
+  },
+  {
+    nome: "Caneca de Suits",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/5VY0fhwuxe",
+    foto: "img/produto-caneca-suits.jpg",
+  },
+  {
+    nome: "Camiseta O Silêncio dos Inocentes",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/3qPmcbKzNx",
+    foto: "img/produto-camiseta-silencio-inocentes.jpg",
+  },
+  {
+    nome: "Os Segredos do Lobo, de Jordan Belfort",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/4fytg52NKD",
+    foto: "img/produto-livro-segredos-do-lobo.jpg",
+  },
+  {
+    nome: "As 48 Leis do Poder",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/8Ks30vosnJ",
+    foto: "img/produto-48-leis.jpg",
+  },
+  // Xadrez
+  {
+    nome: "Tabuleiros e peças de xadrez",
+    loja: "Shopee",
+    url: "https://s.shopee.com.br/5qAhxbX5Hh",
+    foto: "img/produto-xadrez.jpg",
   },
   {
     nome: "Tabuleiro magnético dobrável",
