@@ -172,12 +172,6 @@ const PRODUTOS = [
     url: "https://s.shopee.com.br/9ARA0Sli6W",
     foto: "img/produto-relogio-digital.jpg",
   },
-  {
-    nome: "Xadrez magnético de viagem",
-    loja: "Shopee",
-    url: "https://s.shopee.com.br/80FCcJq9TH",
-    foto: "img/produto-xadrez-viagem.jpg",
-  },
   // Escondido em 22/12/2026: a Shopee responde "O produto não existe".
   // {
   //   nome: "Cartão do Saul",
